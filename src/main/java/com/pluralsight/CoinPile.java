@@ -13,4 +13,9 @@ public class CoinPile implements Valuable{
         return this.coins;
     }
 
+    @Override
+    public String toString(){
+        return "CoinPile - value: " + getValue();
+    }
+
 }
